@@ -2,9 +2,15 @@
 <style>body{font-family:system-ui,sans-serif;margin:0;padding:16px;max-width:680px;background:#0f1419;color:#f4f6f8;line-height:1.5}h1{font-size:24px;margin:8px 0 4px}h1 span{color:#e86f52}h2{font-size:17px;margin-top:24px;color:#e86f52}p,li{font-size:15px;color:#c9d1d9}a{color:#e86f52}</style></head><body>
 <h1>Trac<span>é</span></h1>
 <p>An Android and Android TV app from MA Soft that turns a shared Google Maps link (a place, a route or a saved list) into a travel itinerary: landmarks, photo spots and food stops just off your route.</p>
+<p><a href="trace/"><b>Open the web version</b></a> (private, password protected).</p>
 <h2>Public APIs this app uses</h2>
 <ul>
 <li><b>Wikipedia (MediaWiki Action API)</b>: nearby articles (geosearch), short descriptions, lead images and intro extracts. Each request identifies the app as <code>Trace/&lt;version&gt;</code> with a link to this page.</li>
+<li><b>Wikivoyage (MediaWiki Action API)</b>: travel guide sections for the towns on a route, with the same identification.</li>
+<li><b>OpenStreetMap</b>: map tiles (kept on the device once seen), and Overpass queries for places, opening hours and public car parks near a venue (overpass-api.de, with a public mirror when it is busy).</li>
+<li><b>FOSSGIS OSRM router</b> (routing.openstreetmap.de): driving times along a route.</li>
+<li><b>Open-Meteo</b>: the forecast for the days of a plan, to warn about outdoor plans in rain or heat.</li>
+<li><b>Frankfurter</b> (European Central Bank rates): exchange rates for trip expenses, fetched at most once a day.</li>
 <li><b>Google Places API and Routes API</b>: only when a user adds their own API key in the app's settings.</li>
 </ul>
 <h2>How the app keeps its traffic light</h2>
